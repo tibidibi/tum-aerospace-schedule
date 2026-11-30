@@ -504,7 +504,7 @@
    "date": "2026-11-30",
    "dishes": [
     {
-     "name": "Ravioli mit Tomate-Basilikumfüllung , dazu Tomaten-Frischkäse Sauce",
+     "name": "Tortellini mit Käsefüllung , dazu Tomaten-Frischkäse Sauce",
      "dish_type": "Pasta",
      "labels": [
       "VEGETARIAN"
@@ -512,7 +512,7 @@
      "prices": null
     },
     {
-     "name": "Polenta mit Wurzelgemüse",
+     "name": "Roter Linseneintopf mit Gemüse",
      "dish_type": "Studitopf",
      "labels": [
       "VEGAN",
@@ -537,7 +537,15 @@
      "prices": null
     },
     {
-     "name": "Bayerisch Creme mit Himbeermark",
+     "name": "Pfannkuchen mit Heidelbeerfüllung und Vanillesauce",
+     "dish_type": "Süßspeise",
+     "labels": [
+      "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Creme-Tiramisu",
      "dish_type": "Dessert (Glas)",
      "labels": [],
      "prices": null
@@ -548,10 +556,9 @@
    "date": "2026-12-01",
    "dishes": [
     {
-     "name": "Pasta mit mediterraner Tomatensauce",
+     "name": "Nudelauflauf mit Gemüse dazu Tomatensauce",
      "dish_type": "Pasta",
      "labels": [
-      "VEGAN",
       "VEGETARIAN"
      ],
      "prices": null
@@ -582,9 +589,11 @@
      "prices": null
     },
     {
-     "name": "Tagesdessert",
+     "name": "Kirsch-Mascarpone-Creme",
      "dish_type": "Dessert (Glas)",
-     "labels": [],
+     "labels": [
+      "VEGETARIAN"
+     ],
      "prices": null
     }
    ]
