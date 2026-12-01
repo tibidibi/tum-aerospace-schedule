@@ -3,51 +3,6 @@
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/gastronomie/speiseplan/speiseplan_433_-de.html",
  "days": [
   {
-   "date": "2026-11-16",
-   "dishes": [
-    {
-     "name": "Kürbis-Teigtaschen mit Käsesauce, Kirschtomaten und Basilikum",
-     "dish_type": "Pasta",
-     "labels": [
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Asia-Reisbällchen mit veganem Currydip",
-     "dish_type": "Wok",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Bulgur mit Gemüse",
-     "dish_type": "Studitopf",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Hähnchenschnitzel (1 Stück) mit Mango-Chili-Dip",
-     "dish_type": "Fleisch",
-     "labels": [],
-     "prices": null
-    },
-    {
-     "name": "Topfencreme mit Himbeeren",
-     "dish_type": "Dessert (Glas)",
-     "labels": [
-      "VEGETARIAN"
-     ],
-     "prices": null
-    }
-   ]
-  },
-  {
    "date": "2026-11-17",
    "dishes": [
     {
@@ -564,8 +519,25 @@
      "prices": null
     },
     {
-     "name": "Gersteneintopf",
+     "name": "Tortellini mit Käsefüllung , dazu Tomaten-Frischkäse Sauce",
+     "dish_type": "Pasta",
+     "labels": [
+      "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Roter Linseneintopf mit Gemüse",
      "dish_type": "Studitopf",
+     "labels": [
+      "VEGAN",
+      "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Couscous mit Gemüse",
+     "dish_type": "",
      "labels": [
       "VEGAN",
       "VEGETARIAN"
@@ -581,7 +553,15 @@
      "prices": null
     },
     {
-     "name": "Münchner Biergulasch vom Rind",
+     "name": "Cordon bleu vom Schwein (1 Stück) (mit Formfleisch Kochschinken)",
+     "dish_type": "Fleisch",
+     "labels": [
+      "PORK"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Paprikagulasch vom Rind",
      "dish_type": "Fleisch",
      "labels": [
       "BEEF"
@@ -914,6 +894,40 @@
     {
      "name": "Marillenknödel mit Vanillesauce",
      "dish_type": "Süßspeise",
+     "labels": [
+      "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Tagesdessert",
+     "dish_type": "Dessert (Glas)",
+     "labels": [],
+     "prices": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "dishes": [
+    {
+     "name": "Kartoffelgulasch mit Paprika",
+     "dish_type": "Studitopf",
+     "labels": [
+      "VEGAN",
+      "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Hähnchenschnitzel mit Kürbiskernpanade (1 Stück) und Bratensauce",
+     "dish_type": "Fleisch",
+     "labels": [],
+     "prices": null
+    },
+    {
+     "name": "Blumenkohl-Käse-Medaillon mit Salsa",
+     "dish_type": "Vegan",
      "labels": [
       "VEGETARIAN"
      ],
