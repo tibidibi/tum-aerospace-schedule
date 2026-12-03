@@ -3,98 +3,6 @@
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/gastronomie/speiseplan/speiseplan_433_-de.html",
  "days": [
   {
-   "date": "2026-11-17",
-   "dishes": [
-    {
-     "name": "Pasta all'arrabiata",
-     "dish_type": "Pasta",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Tandoori Chicken (1 Stück) in Joghurtmarinade und Gurken-Minz-Dip",
-     "dish_type": "Grill",
-     "labels": [],
-     "prices": null
-    },
-    {
-     "name": "Rotes Linsendahl mit Lauch und Koriander",
-     "dish_type": "Wok",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Zartweizen mit Erbsen, Karotten und Mais",
-     "dish_type": "Studitopf",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Veganer Chiapudding mit Kokosmilch und Mangospiegel",
-     "dish_type": "Dessert (Glas)",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    }
-   ]
-  },
-  {
-   "date": "2026-11-18",
-   "dishes": [
-    {
-     "name": "Pasta all'arrabiata",
-     "dish_type": "Pasta",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Pikanter Pilztopf mit Kartoffeln und Kraut",
-     "dish_type": "Studitopf",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Quinoa-Grünkern-Strudel mit Sauerrahm-Dip",
-     "dish_type": "Vegetarisch/fleischlos",
-     "labels": [
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Pfannengyros von der Pute mit Tsatsiki",
-     "dish_type": "Fleisch",
-     "labels": [],
-     "prices": null
-    },
-    {
-     "name": "Grießbrei mit Zimtzucker",
-     "dish_type": "Dessert (Glas)",
-     "labels": [
-      "VEGETARIAN"
-     ],
-     "prices": null
-    }
-   ]
-  },
-  {
    "date": "2026-11-19",
    "dishes": [
     {
@@ -582,6 +490,14 @@
    "date": "2026-12-02",
    "dishes": [
     {
+     "name": "Überbackene Tortellini mit Käsefüllung mit Champignons und Gemüse",
+     "dish_type": "Pasta",
+     "labels": [
+      "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
      "name": "Vegane Pasta mit Räuchertofu",
      "dish_type": "Pasta",
      "labels": [
@@ -600,7 +516,7 @@
      "prices": null
     },
     {
-     "name": "Yufkateigschnecke mit Spinatfüllung mit Sojajoghurtdip",
+     "name": "Yufkateigschnecke mit Spinatfüllung mit Tomatensauce",
      "dish_type": "Vegetarisch/fleischlos",
      "labels": [
       "VEGAN",
@@ -609,15 +525,32 @@
      "prices": null
     },
     {
-     "name": "Hirschgulasch",
+     "name": "Hirschgulasch in Glühwein-Preiselbeersauce",
      "dish_type": "Fleisch",
      "labels": [],
      "prices": null
     },
     {
-     "name": "Tagesdessert",
+     "name": "Paprikagulasch vom Rind",
+     "dish_type": "Fleisch",
+     "labels": [
+      "BEEF"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Bayrisch Creme mit frischen Himbeeren",
      "dish_type": "Dessert (Glas)",
      "labels": [],
+     "prices": null
+    },
+    {
+     "name": "Frische Ananas mit Kokosflocken",
+     "dish_type": "",
+     "labels": [
+      "VEGAN",
+      "VEGETARIAN"
+     ],
      "prices": null
     }
    ]
@@ -929,6 +862,32 @@
      "name": "Blumenkohl-Käse-Medaillon mit Salsa",
      "dish_type": "Vegan",
      "labels": [
+      "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Tagesdessert",
+     "dish_type": "Dessert (Glas)",
+     "labels": [],
+     "prices": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "dishes": [
+    {
+     "name": "Gegrilltes Putensteak (1 Stück) mit Champignonsauce",
+     "dish_type": "Grill",
+     "labels": [],
+     "prices": null
+    },
+    {
+     "name": "Zartweizen mit Kürbis, Lauch und Kräutern",
+     "dish_type": "Studitopf",
+     "labels": [
+      "VEGAN",
       "VEGETARIAN"
      ],
      "prices": null
