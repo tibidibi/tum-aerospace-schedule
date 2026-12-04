@@ -3,50 +3,6 @@
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/gastronomie/speiseplan/speiseplan_433_-de.html",
  "days": [
   {
-   "date": "2026-11-19",
-   "dishes": [
-    {
-     "name": "Schweinesteak (1 Stück) vom Grill (S vom Strohschwein) mit Champignonsauce",
-     "dish_type": "Grill",
-     "labels": [],
-     "prices": null
-    },
-    {
-     "name": "Thailändische Frühlingsrolle mit Sweet-Chilisauce",
-     "dish_type": "Wok",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Curry-Mie-Nudeln mit Asiagemüse",
-     "dish_type": "Wok",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Kürbis-Reistopf mit Tomaten",
-     "dish_type": "Studitopf",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Panna Cotta mit Amarettini",
-     "dish_type": "Dessert (Glas)",
-     "labels": [],
-     "prices": null
-    }
-   ]
-  },
-  {
    "date": "2026-11-20",
    "dishes": [
     {
@@ -597,16 +553,19 @@
    "date": "2026-12-04",
    "dishes": [
     {
-     "name": "Grüner Erbseneintopf",
+     "name": "Eintopf mit roten Linsen, Möhren und Blumenkohl",
      "dish_type": "Studitopf",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
+     "labels": [],
      "prices": null
     },
     {
-     "name": "Zanderfilet (1 Stück) nach Müllerin Art mit Zitronensauce",
+     "name": "Schweinegeschnetzeltes (S vom Strohschwein) in Pfefferrahmsauce",
+     "dish_type": "Fleisch",
+     "labels": [],
+     "prices": null
+    },
+    {
+     "name": "Panierter Seelachs (1 Stück) mit Zitronensauce",
      "dish_type": "Fisch",
      "labels": [
       "FISH"
@@ -622,7 +581,7 @@
      "prices": null
     },
     {
-     "name": "Tagesdessert",
+     "name": "Lebkuchen Mousse",
      "dish_type": "Dessert (Glas)",
      "labels": [],
      "prices": null
@@ -889,6 +848,76 @@
      "labels": [
       "VEGAN",
       "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Tagesdessert",
+     "dish_type": "Dessert (Glas)",
+     "labels": [],
+     "prices": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "dishes": [
+    {
+     "name": "Pikanter Pilztopf mit Kartoffeln und Kraut",
+     "dish_type": "Studitopf",
+     "labels": [
+      "VEGAN",
+      "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Spinatknödel mit Bergkäsesauce",
+     "dish_type": "Vegetarisch/fleischlos",
+     "labels": [],
+     "prices": null
+    },
+    {
+     "name": "Rinderbraten (1 Scheibe) mit Rotweinsauce",
+     "dish_type": "Fleisch",
+     "labels": [
+      "BEEF"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Tagesdessert",
+     "dish_type": "Dessert (Glas)",
+     "labels": [],
+     "prices": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "dishes": [
+    {
+     "name": "Asiatische Reispfanne mit Gemüse und Ei",
+     "dish_type": "Wok",
+     "labels": [
+      "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Wintergemüseeintopf",
+     "dish_type": "Studitopf",
+     "labels": [
+      "VEGAN",
+      "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Schweineschnitzel Wiener Art (1 Stück)",
+     "dish_type": "Fleisch",
+     "labels": [
+      "PORK"
      ],
      "prices": null
     },
