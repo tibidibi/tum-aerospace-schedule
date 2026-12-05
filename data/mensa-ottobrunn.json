@@ -3,42 +3,6 @@
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/gastronomie/speiseplan/speiseplan_433_-de.html",
  "days": [
   {
-   "date": "2026-11-20",
-   "dishes": [
-    {
-     "name": "Gemüsecurry",
-     "dish_type": "Wok",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Paella (mit Meeresfrüchten und Hähnchenfleisch)",
-     "dish_type": "Fisch",
-     "labels": [],
-     "prices": null
-    },
-    {
-     "name": "Kaiserschmarrn mit Apfelmus",
-     "dish_type": "Süßspeise",
-     "labels": [
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Joghurt mit Kirschen",
-     "dish_type": "Dessert (Glas)",
-     "labels": [
-      "VEGETARIAN"
-     ],
-     "prices": null
-    }
-   ]
-  },
-  {
    "date": "2026-11-23",
    "dishes": [
     {
@@ -601,7 +565,7 @@
      "prices": null
     },
     {
-     "name": "Grüne Bohnen in Kokos-Zitronensauce",
+     "name": "Reistopf mit Kidneybohnen, Paprika und Mais",
      "dish_type": "Studitopf",
      "labels": [
       "VEGAN",
@@ -613,6 +577,14 @@
      "name": "Pikante Chickenwings (6 Stück) mit Sweet-Chili-Sauce",
      "dish_type": "Fleisch",
      "labels": [],
+     "prices": null
+    },
+    {
+     "name": "Mini-Germknödel mit Kirschfüllung, dazu Vanillesauce",
+     "dish_type": "Süßspeise",
+     "labels": [
+      "VEGETARIAN"
+     ],
      "prices": null
     },
     {
@@ -644,7 +616,7 @@
      "prices": null
     },
     {
-     "name": "Veganer Eintopf mit Kraut, Kartoffeln und Roter Beete",
+     "name": "Kartoffelgulasch mit Paprika",
      "dish_type": "Studitopf",
      "labels": [
       "VEGAN",
@@ -690,12 +662,9 @@
      "prices": null
     },
     {
-     "name": "Eintopf mit Reis, Bohnen und Gemüse",
+     "name": "Eintopf mit roten Linsen, Möhren und Blumenkohl",
      "dish_type": "Studitopf",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
+     "labels": [],
      "prices": null
     },
     {
@@ -747,7 +716,13 @@
      "prices": null
     },
     {
-     "name": "Veganes Tomatenragout mit Falafel",
+     "name": "Schweinegeschnetzeltes (S vom Strohschwein) in Pfefferrahmsauce",
+     "dish_type": "Fleisch",
+     "labels": [],
+     "prices": null
+    },
+    {
+     "name": "Veganes Zucchini-Hummus mit Kürbis-Falafel",
      "dish_type": "Vegan",
      "labels": [
       "VEGAN",
@@ -918,6 +893,42 @@
      "dish_type": "Fleisch",
      "labels": [
       "PORK"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Tagesdessert",
+     "dish_type": "Dessert (Glas)",
+     "labels": [],
+     "prices": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "dishes": [
+    {
+     "name": "Kartoffeleintopf mit Majoran",
+     "dish_type": "Studitopf",
+     "labels": [
+      "VEGAN",
+      "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Panierter Seelachs (1 Stück) mit Remouladensuce",
+     "dish_type": "Fisch",
+     "labels": [
+      "FISH"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Kaiserschmarrn mit Apfelmus",
+     "dish_type": "Süßspeise",
+     "labels": [
+      "VEGETARIAN"
      ],
      "prices": null
     },
