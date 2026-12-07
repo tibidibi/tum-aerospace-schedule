@@ -556,7 +556,7 @@
    "date": "2026-12-07",
    "dishes": [
     {
-     "name": "Tortellini mit Kürbis-Tomatensauce",
+     "name": "Tortellini Verdura mit Kürbis-Tomatensauce",
      "dish_type": "Pasta",
      "labels": [
       "VEGAN",
@@ -588,6 +588,14 @@
      "prices": null
     },
     {
+     "name": "Apfelstrudel mit Vanillesauce",
+     "dish_type": "",
+     "labels": [
+      "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
      "name": "Thailändische Frühlingsrolle mit Sweet-Chilisauce",
      "dish_type": "Vegan",
      "labels": [
@@ -597,9 +605,11 @@
      "prices": null
     },
     {
-     "name": "Tagesdessert",
+     "name": "Grießbrei mit Zimtzucker",
      "dish_type": "Dessert (Glas)",
-     "labels": [],
+     "labels": [
+      "VEGETARIAN"
+     ],
      "prices": null
     }
    ]
@@ -653,6 +663,12 @@
    "date": "2026-12-09",
    "dishes": [
     {
+     "name": "Pfannengyros vom Schwein (S vom Strohschwein)",
+     "dish_type": "Grill",
+     "labels": [],
+     "prices": null
+    },
+    {
      "name": "Gemüsecurry aus Blumenkohl und Broccoli",
      "dish_type": "Wok",
      "labels": [
@@ -701,7 +717,7 @@
      "prices": null
     },
     {
-     "name": "Gegrillte Hähnchenbrust (1 Stück) mit Pfannengemüse",
+     "name": "Gegrillte Hähnchenbrust (1 Stück) mit Ofengemüse",
      "dish_type": "Grill",
      "labels": [],
      "prices": null
@@ -716,9 +732,11 @@
      "prices": null
     },
     {
-     "name": "Schweinegeschnetzeltes (S vom Strohschwein) in Pfefferrahmsauce",
+     "name": "Weißwurst-Gulasch mit Champignons",
      "dish_type": "Fleisch",
-     "labels": [],
+     "labels": [
+      "PORK"
+     ],
      "prices": null
     },
     {
@@ -827,6 +845,14 @@
      "prices": null
     },
     {
+     "name": "Dampfnudel mit Vanillesauce",
+     "dish_type": "Süßspeise",
+     "labels": [
+      "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
      "name": "Tagesdessert",
      "dish_type": "Dessert (Glas)",
      "labels": [],
@@ -847,7 +873,7 @@
      "prices": null
     },
     {
-     "name": "Spinatknödel mit Bergkäsesauce",
+     "name": "Spinatspätzlepfanne mit Bergkäse und abgeschmelzten Zwiebeln",
      "dish_type": "Vegetarisch/fleischlos",
      "labels": [],
      "prices": null
@@ -872,14 +898,6 @@
    "date": "2026-12-17",
    "dishes": [
     {
-     "name": "Asiatische Reispfanne mit Gemüse und Ei",
-     "dish_type": "Wok",
-     "labels": [
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
      "name": "Wintergemüseeintopf",
      "dish_type": "Studitopf",
      "labels": [
@@ -893,6 +911,14 @@
      "dish_type": "Fleisch",
      "labels": [
       "PORK"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Pfannkuchen mit Heidelbeerfüllung und Vanillesauce",
+     "dish_type": "Süßspeise",
+     "labels": [
+      "VEGETARIAN"
      ],
      "prices": null
     },
