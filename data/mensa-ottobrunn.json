@@ -3,64 +3,6 @@
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/gastronomie/speiseplan/speiseplan_433_-de.html",
  "days": [
   {
-   "date": "2026-11-25",
-   "dishes": [
-    {
-     "name": "Spinatspätzlepfanne mit Champignons, Kraut und Paprika",
-     "dish_type": "Pasta",
-     "labels": [
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Brasilianisches Brathähnchen (1 Stück)- Frango a Passarinho mit Sauerrahm-Dip",
-     "dish_type": "Wok",
-     "labels": [],
-     "prices": null
-    },
-    {
-     "name": "Gemüsecurry aus Blumenkohl und Broccoli",
-     "dish_type": "Studitopf",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Ravioli gefüllt mit Tomate und Basilikum, dazu Tomatensauce",
-     "dish_type": "Vegetarisch/fleischlos",
-     "labels": [
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Kartoffeltaschen mit Kräuterfrischkäse und Sauerrahmdip",
-     "dish_type": "",
-     "labels": [
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Schweineschnitzel Wiener Art (1 Stück) mit Sauerrahmdip",
-     "dish_type": "Fleisch",
-     "labels": [
-      "PORK"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Weiße Schokoladenmousse",
-     "dish_type": "Dessert (Glas)",
-     "labels": [],
-     "prices": null
-    }
-   ]
-  },
-  {
    "date": "2026-11-26",
    "dishes": [
     {
@@ -686,8 +628,16 @@
    "date": "2026-12-10",
    "dishes": [
     {
-     "name": "Kürbis-Teigtaschen mit Käsesauce, Kirschtomaten und Basilikum",
+     "name": "Tortellini mit Käsefüllung dazu Tomatensauce",
      "dish_type": "Pasta",
+     "labels": [
+      "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Ravioli gefüllt mit Tomate und Basilikum, dazu Tomatensauce",
+     "dish_type": "",
      "labels": [
       "VEGETARIAN"
      ],
@@ -700,7 +650,7 @@
      "prices": null
     },
     {
-     "name": "Pikanter Eintopf mit weißen Bohnen und Paprika",
+     "name": "Gelbes Gemüsecurry",
      "dish_type": "Studitopf",
      "labels": [
       "VEGAN",
@@ -709,10 +659,11 @@
      "prices": null
     },
     {
-     "name": "Bayerisches Würstelgulasch mit Champignons",
+     "name": "Bayerisches Weißwurstgulasch mit Champignons",
      "dish_type": "Fleisch",
      "labels": [
-      "PORK"
+      "PORK",
+      "BEEF"
      ],
      "prices": null
     },
@@ -734,9 +685,11 @@
      "prices": null
     },
     {
-     "name": "Tagesdessert",
+     "name": "Mangocreme",
      "dish_type": "Dessert (Glas)",
-     "labels": [],
+     "labels": [
+      "VEGETARIAN"
+     ],
      "prices": null
     }
    ]
@@ -754,7 +707,7 @@
      "prices": null
     },
     {
-     "name": "Gebratenes Seelachsfilet (1 Stück) mit Gemüse und Weißweinsauce",
+     "name": "Gebratenes Seelachsfilet (1 Stück) mit Weißweinsauce",
      "dish_type": "Fisch",
      "labels": [
       "FISH"
@@ -994,6 +947,35 @@
     },
     {
      "name": "Rinderroulade in Rotweinsauce (1 Stück)",
+     "dish_type": "Fleisch",
+     "labels": [
+      "PORK",
+      "BEEF"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Tagesdessert",
+     "dish_type": "Dessert (Glas)",
+     "labels": [],
+     "prices": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "dishes": [
+    {
+     "name": "Bunter Gemüseeintopf",
+     "dish_type": "Studitopf",
+     "labels": [
+      "VEGAN",
+      "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Wiener Würstchen (2 Stück) mit Kartoffelsalat",
      "dish_type": "Fleisch",
      "labels": [
       "PORK",
