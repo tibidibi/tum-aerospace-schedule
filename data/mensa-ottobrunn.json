@@ -612,6 +612,20 @@
    "date": "2026-12-14",
    "dishes": [
     {
+     "name": "Teigtaschen gefüllt mit Trüffel und Käse in Tomatensauce",
+     "dish_type": "Pasta",
+     "labels": [
+      "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Hähnchenspieß (1 Stück)",
+     "dish_type": "Grill",
+     "labels": [],
+     "prices": null
+    },
+    {
      "name": "Kartoffelgulasch mit Paprika",
      "dish_type": "Studitopf",
      "labels": [
@@ -629,15 +643,24 @@
      "prices": null
     },
     {
-     "name": "Hähnchenschnitzel mit Kürbiskernpanade (1 Stück) und Bratensauce",
+     "name": "Hähnchenschnitzel mit Kürbiskernpanade (1 Stück)",
      "dish_type": "Fleisch",
      "labels": [],
      "prices": null
     },
     {
-     "name": "Tagesdessert",
+     "name": "Kokos-Panna-Cotta mit Mangopüree",
      "dish_type": "Dessert (Glas)",
      "labels": [],
+     "prices": null
+    },
+    {
+     "name": "Frische Melone",
+     "dish_type": "",
+     "labels": [
+      "VEGAN",
+      "VEGETARIAN"
+     ],
      "prices": null
     }
    ]
@@ -701,18 +724,18 @@
      "prices": null
     },
     {
-     "name": "Bayerisches Weißwurstgulasch mit Champignons",
+     "name": "Rinderbraten (1 Scheibe) mit Rotweinsauce",
      "dish_type": "Fleisch",
      "labels": [
-      "PORK",
       "BEEF"
      ],
      "prices": null
     },
     {
-     "name": "Rinderbraten (1 Scheibe) mit Rotweinsauce",
+     "name": "Bayerisches Weißwurstgulasch mit Champignons",
      "dish_type": "Fleisch",
      "labels": [
+      "PORK",
       "BEEF"
      ],
      "prices": null
