@@ -638,7 +638,7 @@
    "date": "2026-12-16",
    "dishes": [
     {
-     "name": "Pikanter Pilztopf mit Kartoffeln und Kraut",
+     "name": "Pikanter Pilztopf mit Kartoffeln und Karotten",
      "dish_type": "Studitopf",
      "labels": [
       "VEGAN",
@@ -647,8 +647,14 @@
      "prices": null
     },
     {
-     "name": "Spinatspätzlepfanne mit Bergkäse und abgeschmelzten Zwiebeln",
+     "name": "Spinatspätzle mit Bergkäse",
      "dish_type": "Vegetarisch/fleischlos",
+     "labels": [],
+     "prices": null
+    },
+    {
+     "name": "Schweinegeschnetzeltes (S vom Strohschwein) in Pfeffer-Pilzrahmsauce",
+     "dish_type": "Fleisch",
      "labels": [],
      "prices": null
     },
@@ -661,18 +667,20 @@
      "prices": null
     },
     {
-     "name": "Bayerisches Weißwurstgulasch mit Champignons",
-     "dish_type": "Fleisch",
+     "name": "Hausgemachtes Tiramisucreme mit Amaretto",
+     "dish_type": "Dessert (Glas)",
      "labels": [
-      "PORK",
-      "BEEF"
+      "VEGETARIAN"
      ],
      "prices": null
     },
     {
-     "name": "Tagesdessert",
-     "dish_type": "Dessert (Glas)",
-     "labels": [],
+     "name": "Frische Ananas mit Kokosflocken",
+     "dish_type": "",
+     "labels": [
+      "VEGAN",
+      "VEGETARIAN"
+     ],
      "prices": null
     }
    ]
@@ -686,6 +694,14 @@
      "labels": [
       "VEGAN",
       "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Rinderbraten (1 Scheibe) mit Rotweinsauce",
+     "dish_type": "Fleisch",
+     "labels": [
+      "BEEF"
      ],
      "prices": null
     },
