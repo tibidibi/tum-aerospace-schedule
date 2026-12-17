@@ -3,75 +3,6 @@
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/gastronomie/speiseplan/speiseplan_433_-de.html",
  "days": [
   {
-   "date": "2026-12-02",
-   "dishes": [
-    {
-     "name": "Überbackene Tortellini mit Käsefüllung mit Champignons und Gemüse",
-     "dish_type": "Pasta",
-     "labels": [
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Vegane Pasta mit Räuchertofu",
-     "dish_type": "Pasta",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Reistopf mit Kidneybohnen, Paprika und Mais",
-     "dish_type": "Studitopf",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Yufkateigschnecke mit Spinatfüllung mit Tomatensauce",
-     "dish_type": "Vegetarisch/fleischlos",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Hirschgulasch in Glühwein-Preiselbeersauce",
-     "dish_type": "Fleisch",
-     "labels": [],
-     "prices": null
-    },
-    {
-     "name": "Paprikagulasch vom Rind",
-     "dish_type": "Fleisch",
-     "labels": [
-      "BEEF"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Bayrisch Creme mit frischen Himbeeren",
-     "dish_type": "Dessert (Glas)",
-     "labels": [],
-     "prices": null
-    },
-    {
-     "name": "Frische Ananas mit Kokosflocken",
-     "dish_type": "",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    }
-   ]
-  },
-  {
    "date": "2026-12-03",
    "dishes": [
     {
@@ -689,7 +620,7 @@
    "date": "2026-12-17",
    "dishes": [
     {
-     "name": "Wintergemüseeintopf",
+     "name": "Pikanter Gemüseeintopf mit Kürbis",
      "dish_type": "Studitopf",
      "labels": [
       "VEGAN",
@@ -698,10 +629,10 @@
      "prices": null
     },
     {
-     "name": "Rinderbraten (1 Scheibe) mit Rotweinsauce",
-     "dish_type": "Fleisch",
+     "name": "Börekschnecke mit Feta",
+     "dish_type": "Vegetarisch/fleischlos",
      "labels": [
-      "BEEF"
+      "VEGETARIAN"
      ],
      "prices": null
     },
@@ -714,7 +645,27 @@
      "prices": null
     },
     {
-     "name": "Pfannkuchen mit Heidelbeerfüllung und Vanillesauce",
+     "name": "Hähnchenschnitzel mit Kürbiskernpanade (1 Stück)",
+     "dish_type": "",
+     "labels": [],
+     "prices": null
+    },
+    {
+     "name": "Rinderbraten (1 Scheibe) mit Rotweinsauce",
+     "dish_type": "Fleisch",
+     "labels": [
+      "BEEF"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Schweinegeschnetzeltes (S vom Strohschwein) in Pfeffer-Pilzrahmsauce",
+     "dish_type": "Fleisch",
+     "labels": [],
+     "prices": null
+    },
+    {
+     "name": "Pfannkuchen mit Heidelbeerfüllung dazu Vanillesauce oder Orangensauce",
      "dish_type": "Süßspeise",
      "labels": [
       "VEGETARIAN"
@@ -722,9 +673,11 @@
      "prices": null
     },
     {
-     "name": "Tagesdessert",
+     "name": "Kirsch-Mascarpone-Creme",
      "dish_type": "Dessert (Glas)",
-     "labels": [],
+     "labels": [
+      "VEGETARIAN"
+     ],
      "prices": null
     }
    ]
