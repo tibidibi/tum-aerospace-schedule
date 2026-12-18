@@ -3,44 +3,6 @@
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/gastronomie/speiseplan/speiseplan_433_-de.html",
  "days": [
   {
-   "date": "2026-12-03",
-   "dishes": [
-    {
-     "name": "Spinatspätzlepfanne mit Bergkäse und abgeschmelzten Zwiebeln",
-     "dish_type": "Pasta",
-     "labels": [],
-     "prices": null
-    },
-    {
-     "name": "Eintopf mit roten Linsen, Möhren und Blumenkohl",
-     "dish_type": "Studitopf",
-     "labels": [],
-     "prices": null
-    },
-    {
-     "name": "Schweinegeschnetzeltes (S vom Strohschwein) in Rahmsauce",
-     "dish_type": "Fleisch",
-     "labels": [],
-     "prices": null
-    },
-    {
-     "name": "Kürbisfalafel mit Zucchini-Hummus",
-     "dish_type": "Vegan",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Tagesdessert",
-     "dish_type": "Dessert (Glas)",
-     "labels": [],
-     "prices": null
-    }
-   ]
-  },
-  {
    "date": "2026-12-04",
    "dishes": [
     {
@@ -686,7 +648,7 @@
    "date": "2026-12-18",
    "dishes": [
     {
-     "name": "Kartoffeleintopf mit Majoran",
+     "name": "Grüner Erbseneintopf",
      "dish_type": "Studitopf",
      "labels": [
       "VEGAN",
@@ -703,17 +665,12 @@
      "prices": null
     },
     {
-     "name": "Kaiserschmarrn mit Apfelmus",
-     "dish_type": "Süßspeise",
+     "name": "Kokos-Frucht-Smoothie",
+     "dish_type": "Dessert (Glas)",
      "labels": [
+      "VEGAN",
       "VEGETARIAN"
      ],
-     "prices": null
-    },
-    {
-     "name": "Tagesdessert",
-     "dish_type": "Dessert (Glas)",
-     "labels": [],
      "prices": null
     }
    ]
