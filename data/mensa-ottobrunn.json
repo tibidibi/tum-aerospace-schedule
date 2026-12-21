@@ -640,7 +640,7 @@
    "date": "2026-12-21",
    "dishes": [
     {
-     "name": "Champignonreistopf",
+     "name": "Grüner Erbseneintopf",
      "dish_type": "Studitopf",
      "labels": [
       "VEGAN",
@@ -658,9 +658,19 @@
      "prices": null
     },
     {
-     "name": "Tagesdessert",
+     "name": "Pfannkuchen mit Kirschfüllung und Vanillesauce",
+     "dish_type": "Süßspeise",
+     "labels": [
+      "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Creme Tiramisu",
      "dish_type": "Dessert (Glas)",
-     "labels": [],
+     "labels": [
+      "VEGETARIAN"
+     ],
      "prices": null
     }
    ]
