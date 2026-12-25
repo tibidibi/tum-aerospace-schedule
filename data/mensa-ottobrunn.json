@@ -3,147 +3,6 @@
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/gastronomie/speiseplan/speiseplan_433_-de.html",
  "days": [
   {
-   "date": "2026-12-09",
-   "dishes": [
-    {
-     "name": "Pfannengyros vom Schwein (S vom Strohschwein) mit Tzatziki",
-     "dish_type": "Grill",
-     "labels": [
-      "PORK"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Gemüsecurry aus Blumenkohl und Broccoli",
-     "dish_type": "Wok",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Veganes Sojagulasch mit Kürbis und Gemüse",
-     "dish_type": "Studitopf",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Quinoa-Grünkern-Strudel mit Soja-Dip",
-     "dish_type": "Vegetarisch/fleischlos",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Putengulasch mit Paprika",
-     "dish_type": "Fleisch",
-     "labels": [],
-     "prices": null
-    },
-    {
-     "name": "Börekschnecke mit Feta",
-     "dish_type": "Tagessupe, Brot, Obst",
-     "labels": [
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Pudding Vanillegeschmack mit Erdbeeren",
-     "dish_type": "Dessert (Glas)",
-     "labels": [
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Frische Ananas mit Kokosflocken",
-     "dish_type": "",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "dishes": [
-    {
-     "name": "Tortellini mit Käsefüllung dazu Tomatensauce",
-     "dish_type": "Pasta",
-     "labels": [
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Ravioli gefüllt mit Tomate und Basilikum, dazu Tomatensauce",
-     "dish_type": "",
-     "labels": [
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Gegrillte Hähnchenbrust (1 Stück) mit Ofengemüse",
-     "dish_type": "Grill",
-     "labels": [],
-     "prices": null
-    },
-    {
-     "name": "Gelbes Gemüsecurry",
-     "dish_type": "Studitopf",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Bayerisches Weißwurstgulasch mit Champignons",
-     "dish_type": "Fleisch",
-     "labels": [
-      "PORK",
-      "BEEF"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Veganes Zucchini-Hummus mit Kürbis-Falafel",
-     "dish_type": "Vegan",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Börekschnecke mit Feta",
-     "dish_type": "Tagessupe, Brot, Obst",
-     "labels": [
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Mangocreme",
-     "dish_type": "Dessert (Glas)",
-     "labels": [
-      "VEGETARIAN"
-     ],
-     "prices": null
-    }
-   ]
-  },
-  {
    "date": "2026-12-11",
    "dishes": [
     {
@@ -598,6 +457,42 @@
       "PORK",
       "BEEF"
      ],
+     "prices": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "dishes": [
+    {
+     "name": "Champignonreistopf",
+     "dish_type": "Studitopf",
+     "labels": [
+      "VEGAN",
+      "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Kartoffeltaschen mit Kräuterfrischkäse und Sauerrahmdip",
+     "dish_type": "Vegetarisch/fleischlos",
+     "labels": [
+      "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Cevapcici (5 Stück) mit Ajvar",
+     "dish_type": "Fleisch",
+     "labels": [
+      "BEEF"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Tagesdessert",
+     "dish_type": "Dessert (Glas)",
+     "labels": [],
      "prices": null
     }
    ]
