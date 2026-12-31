@@ -3,57 +3,6 @@
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/gastronomie/speiseplan/speiseplan_433_-de.html",
  "days": [
   {
-   "date": "2026-12-16",
-   "dishes": [
-    {
-     "name": "Pikanter Pilztopf mit Kartoffeln und Karotten",
-     "dish_type": "Studitopf",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Spinatspätzle mit Bergkäse",
-     "dish_type": "Vegetarisch/fleischlos",
-     "labels": [],
-     "prices": null
-    },
-    {
-     "name": "Schweinegeschnetzeltes (S vom Strohschwein) in Pfeffer-Pilzrahmsauce",
-     "dish_type": "Fleisch",
-     "labels": [],
-     "prices": null
-    },
-    {
-     "name": "Rinderbraten (1 Scheibe) mit Rotweinsauce",
-     "dish_type": "Fleisch",
-     "labels": [
-      "BEEF"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Hausgemachtes Tiramisucreme mit Amaretto",
-     "dish_type": "Dessert (Glas)",
-     "labels": [
-      "VEGETARIAN"
-     ],
-     "prices": null
-    },
-    {
-     "name": "Frische Ananas mit Kokosflocken",
-     "dish_type": "",
-     "labels": [
-      "VEGAN",
-      "VEGETARIAN"
-     ],
-     "prices": null
-    }
-   ]
-  },
-  {
    "date": "2026-12-17",
    "dishes": [
     {
@@ -412,6 +361,50 @@
     {
      "name": "Milchreis mit Zimtzucker",
      "dish_type": "Süßspeise",
+     "labels": [
+      "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Tagesdessert",
+     "dish_type": "Dessert (Glas)",
+     "labels": [],
+     "prices": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-13",
+   "dishes": [
+    {
+     "name": "Spinatspätzlepfanne mit Bergkäse und abgeschmelzten Zwiebeln",
+     "dish_type": "Pasta",
+     "labels": [
+      "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Rindfleischstreifen Spicy Ginger mit Bambussprossen",
+     "dish_type": "Wok",
+     "labels": [
+      "BEEF"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Bunte Gemüsepaella",
+     "dish_type": "Studitopf",
+     "labels": [
+      "VEGAN",
+      "VEGETARIAN"
+     ],
+     "prices": null
+    },
+    {
+     "name": "Pastinaken-Karotten-Auflauf mit Kräuterdip",
+     "dish_type": "Vegetarisch/fleischlos",
      "labels": [
       "VEGETARIAN"
      ],
